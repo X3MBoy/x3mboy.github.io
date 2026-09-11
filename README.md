@@ -20,7 +20,8 @@
 
 ## PROFESSIONAL PROFILE:
 **System Engineer**
-	Highly analytical and proactive Senior Systems & Cloud Engineer with over 15 years of IT experience and a strong background in Infrastructure as Code (IaC) and automation. Proven track record within Tata Consultancy Services (TCS), Equifax, and Falabella delivering secure multi-cloud governance, migration pipelines, and edge infrastructure management using Akamai CDN (Property Manager, Kona Site Defender WAF, and Fast Purge). Expert in accelerating software delivery through robust CI/CD design, Terraform configuration, Akamai Edge/Caching optimization, and cloud ecosystem management. Highly autonomous and delivery-focused professional with business-level English, adept at collaborating with multi-disciplinary internal teams (Developers, Security, Networking, Engineering, and support) to guarantee high-availability, performance at the edge, and meet strict corporate SLAs.
+
+Highly analytical and proactive Senior Systems & Cloud Engineer with over 15 years of IT experience and a strong background in Infrastructure as Code (IaC) and automation. Proven track record within Tata Consultancy Services (TCS), Equifax, and Falabella delivering secure multi-cloud governance, migration pipelines, and edge infrastructure management using Akamai CDN (Property Manager, Kona Site Defender WAF, and Fast Purge). Expert in accelerating software delivery through robust CI/CD design, Terraform configuration, Akamai Edge/Caching optimization, and cloud ecosystem management. Highly autonomous and delivery-focused professional with business-level English, adept at collaborating with multi-disciplinary internal teams (Developers, Security, Networking, Engineering, and support) to guarantee high-availability, performance at the edge, and meet strict corporate SLAs.
 
 **CORE COMPETENCIES**
 - Cloud & Infrastructure: Azure (AKS, Networking, Governance), GCP, AWS, Akamai CDN (Edge Infrastructure & WAF).  
